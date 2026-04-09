@@ -54,7 +54,7 @@ const Footer = () => {
               accessible medical services to the community.
             </p>
             <div className="footer-social">
-              <a href="#" className="footer-social-icon" aria-label="Facebook">
+              <a href="https://www.facebook.com/profile.php?id=61571431221147" target="_blank" rel="noopener noreferrer" className="footer-social-icon" aria-label="Facebook">
                 <svg
                   width="38"
                   height="38"
@@ -68,7 +68,7 @@ const Footer = () => {
                   />
                 </svg>
               </a>
-              <a href="#" className="footer-social-icon" aria-label="Whatsapp">
+              <a href="https://wa.me/919677787817" target="_blank" rel="noopener noreferrer" className="footer-social-icon" aria-label="Whatsapp">
                 <svg
                   width="37"
                   height="37"
@@ -82,7 +82,7 @@ const Footer = () => {
                   />
                 </svg>
               </a>
-              <a href="#" className="footer-social-icon" aria-label="LinkedIn">
+              <a href="https://www.linkedin.com/company/di-pharma-innovation-pvt-ltd/" target="_blank" rel="noopener noreferrer" className="footer-social-icon" aria-label="LinkedIn">
                 <svg
                   width="28"
                   height="28"
@@ -102,7 +102,7 @@ const Footer = () => {
                   />
                 </svg>
               </a>
-              <a href="#" className="footer-social-icon" aria-label="Instagram">
+              <a href="https://www.instagram.com/di_pharma_innovation/" target="_blank" rel="noopener noreferrer" className="footer-social-icon" aria-label="Instagram">
                 <svg
                   width="32"
                   height="32"
@@ -122,7 +122,7 @@ const Footer = () => {
                   />
                 </svg>
               </a>
-              <a href="#" className="footer-social-icon" aria-label="Email">
+              <a href="mailto:contact@dipharmanovation.com" className="footer-social-icon" aria-label="Email">
                 <svg
                   width="24"
                   height="24"
@@ -137,14 +137,7 @@ const Footer = () => {
                 </svg>
               </a>
             </div>
-            <div className="footer-partner">
-              <h2>Our Partners Companies</h2>
-              <div className="footer-partner-list">
-                <img src={indoPartner} alt="" />
-                <img src={drwill} alt="" />
-                <img src={diwholesale} alt="" />
-              </div>
-            </div>
+
           </div>
 
           <div className="footer-column">
@@ -160,7 +153,7 @@ const Footer = () => {
                 <Link to={"/career"}>Career</Link>
               </li>
               <li>
-                <Link to={"/#partners"}>Partner</Link>
+                <Link to={"/contact"}>Partner</Link>
               </li>
             </ul>
           </div>
@@ -169,10 +162,16 @@ const Footer = () => {
             <h3 className="footer-heading">Support</h3>
             <ul className="footer-links">
               <li>
+                <Link to={"/contact"}>Help Centre</Link>
+              </li>
+              <li>
                 <Link to={"/contact"}>Contact Us</Link>
               </li>
               <li>
                 <Link to={"/contact#faq"}>FAQ</Link>
+              </li>
+              <li>
+                <Link to={"/services#community"}>Community</Link>
               </li>
             </ul>
           </div>
@@ -230,7 +229,7 @@ const Footer = () => {
           <div className="footer-column footer-follow-mobile">
             <h3 className="footer-heading">Follow Us On</h3>
             <div className="footer-social">
-              <a href="#" className="footer-social-icon" aria-label="Facebook">
+              <a href="https://www.facebook.com/profile.php?id=61571431221147" target="_blank" rel="noopener noreferrer" className="footer-social-icon" aria-label="Facebook">
                 <svg
                   width="38"
                   height="38"
@@ -244,7 +243,7 @@ const Footer = () => {
                   />
                 </svg>
               </a>
-              <a href="#" className="footer-social-icon" aria-label="Whatsapp">
+              <a href="https://wa.me/919677787817" target="_blank" rel="noopener noreferrer" className="footer-social-icon" aria-label="Whatsapp">
                 <svg
                   width="37"
                   height="37"
@@ -258,7 +257,7 @@ const Footer = () => {
                   />
                 </svg>
               </a>
-              <a href="#" className="footer-social-icon" aria-label="LinkedIn">
+              <a href="https://www.linkedin.com/company/di-pharma-innovation-pvt-ltd/" target="_blank" rel="noopener noreferrer" className="footer-social-icon" aria-label="LinkedIn">
                 <svg
                   width="28"
                   height="28"
@@ -267,8 +266,8 @@ const Footer = () => {
                   xmlns="http://www.w3.org/2000/svg"
                 >
                   <path
-                    fill-rule="evenodd"
-                    clip-rule="evenodd"
+                    fillRule="evenodd"
+                    clipRule="evenodd"
                     d="M14.5952 10.262V12.2418C15.0098 11.6103 15.5813 11.0972 16.2537 10.7528C16.9261 10.4084 17.6764 10.2445 18.4312 10.2772C22.462 10.2772 23.3335 12.7972 23.3335 16.0755V22.75H19.6002V16.8327C19.6002 15.421 19.3155 13.6057 17.1175 13.6057C14.986 13.6057 14.622 15.1422 14.622 16.7277V22.75H10.9004V10.262H14.5952ZM8.4002 7.12367C8.39974 7.4935 8.29011 7.85497 8.08506 8.16276C7.88001 8.47055 7.58866 8.71095 7.24753 8.85383C6.90655 8.99556 6.53111 9.03264 6.16899 8.96034C5.80687 8.88804 5.47445 8.70963 5.21403 8.44783C4.95313 8.18587 4.7755 7.85261 4.70349 7.48996C4.63148 7.12731 4.6683 6.75147 4.80933 6.4097C4.95035 6.06792 5.18928 5.77547 5.49607 5.56913C5.80286 5.36278 6.16381 5.25175 6.53353 5.25C6.77926 5.25 7.02256 5.29851 7.2495 5.39276C7.47643 5.487 7.68252 5.62513 7.85595 5.79921C8.02937 5.97328 8.16673 6.17989 8.26012 6.40717C8.35352 6.63446 8.40112 6.87794 8.4002 7.12367Z"
                     fill="#222065"
                   />
@@ -278,7 +277,7 @@ const Footer = () => {
                   />
                 </svg>
               </a>
-              <a href="#" className="footer-social-icon" aria-label="Instagram">
+              <a href="https://www.instagram.com/di_pharma_innovation/" target="_blank" rel="noopener noreferrer" className="footer-social-icon" aria-label="Instagram">
                 <svg
                   width="32"
                   height="32"
@@ -298,7 +297,7 @@ const Footer = () => {
                   />
                 </svg>
               </a>
-              <a href="#" className="footer-social-icon" aria-label="Email">
+              <a href="mailto:contact@dipharmanovation.com" className="footer-social-icon" aria-label="Email">
                 <svg
                   width="24"
                   height="24"

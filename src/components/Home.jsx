@@ -52,8 +52,8 @@ const Home = () => {
           <div className={styles.bottomLeft}>
             <div className={styles.social}>
               <span>Follow Us - </span>
-              <a href="#">Facebook.</a> <a href="#">Linked In.</a>{" "}
-              <a href="#">Instagram</a>
+              <a href="https://www.instagram.com/di_pharma_innovation/" target="_blank" rel="noopener noreferrer">Instagram.</a>
+              <a href="https://www.linkedin.com/company/di-pharma-innovation-pvt-ltd/" target="_blank" rel="noopener noreferrer">LinkedIn.</a>
             </div>
           </div>
 
@@ -62,6 +62,9 @@ const Home = () => {
               <strong>DI Polyclinic</strong> delivers trusted healthcare with a focus on patient comfort and personalized care.
             </p>
           </div>
+        </div>
+        <div className={styles.exploreWrapper}>
+          <button className={styles.exploreButton}>Explore More</button>
         </div>
       </section>
     </div>

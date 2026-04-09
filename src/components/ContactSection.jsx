@@ -176,7 +176,7 @@ const ContactSection = () => {
           <div className="info-item">
             <h3 className="info-label">Stay Connected</h3>
             <div className="social-icons">
-              <a href="#" className="social-icon" aria-label="Facebook">
+              <a href="https://www.facebook.com/profile.php?id=61571431221147" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="Facebook">
                 <svg
                   width="38"
                   height="38"
@@ -190,7 +190,7 @@ const ContactSection = () => {
                   />
                 </svg>
               </a>
-              <a href="#" className="social-icon" aria-label="WhatsApp">
+              <a href="https://wa.me/919677787817" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="WhatsApp">
                 <svg
                   width="37"
                   height="37"
@@ -204,7 +204,7 @@ const ContactSection = () => {
                   />
                 </svg>
               </a>
-              <a href="#" className="social-icon" aria-label="Linkedin">
+              <a href="https://www.linkedin.com/company/di-pharma-innovation-pvt-ltd/" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="Linkedin">
                 <svg
                   width="28"
                   height="28"
@@ -224,7 +224,7 @@ const ContactSection = () => {
                   />
                 </svg>
               </a>
-              <a href="#" className="social-icon" aria-label="Instagram">
+              <a href="https://www.instagram.com/di_pharma_innovation/" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="Instagram">
                 <svg
                   width="32"
                   height="32"
@@ -244,7 +244,7 @@ const ContactSection = () => {
                   />
                 </svg>
               </a>
-              <a href="#" className="social-icon" aria-label="Email">
+              <a href="mailto:contact@dipharmanovation.com" className="social-icon" aria-label="Email">
                 <svg
                   width="32"
                   height="32"
@@ -269,8 +269,7 @@ const ContactSection = () => {
           </p>
 
           <form onSubmit={handleSubmit} className="contact-form">
-            <div className="form-row">
-              <div className="form-group">
+            <div className="form-group">
                 <input
                   type="text"
                   name="firstName"
@@ -296,22 +295,7 @@ const ContactSection = () => {
                   <span className="input-error">{errors.lastName}</span>
                 )}
               </div>
-            </div>
 
-            <div className="form-row">
-              <div className="form-group">
-                <input
-                  type="email"
-                  name="email"
-                  placeholder="Email"
-                  value={formData.email}
-                  onChange={handleChange}
-                  required
-                />
-                {errors.email && (
-                  <span className="input-error">{errors.email}</span>
-                )}
-              </div>
               <div className="form-group">
                 <div className="phone-input-wrapper">
                   <div className="select-wrapper">
@@ -342,7 +326,20 @@ const ContactSection = () => {
                   <span className="input-error">{errors.phone}</span>
                 )}
               </div>
-            </div>
+
+              <div className="form-group">
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="Email"
+                  value={formData.email}
+                  onChange={handleChange}
+                  required
+                />
+                {errors.email && (
+                  <span className="input-error">{errors.email}</span>
+                )}
+              </div>
 
             <div className="form-group">
               <input

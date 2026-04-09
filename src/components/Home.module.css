@@ -73,9 +73,9 @@
 
 .social {
     position: absolute;
-    bottom: 70px;
-    left: 125px;
-    font-size: 20px;
+    bottom: 85px;
+    left: 40px;
+    font-size: 16px;
     z-index: 40;
 }
 
@@ -85,70 +85,65 @@
 }
 
 .social a {
-    color: #68769D;
-    margin: 0 5px;
-    font-weight: 500;
+    color: #A0ACCB;
+    margin: 0 6px;
+    font-weight: 400;
     text-decoration: none;
     cursor: pointer;
+    transition: color 0.3s ease;
 }
 
-.networkSvg {
-    width: 100%;
-    max-width: 900px;
-    margin: auto;
+.social a:hover {
+    color: white;
 }
-
-.svgWrapper {
-    width: 620px;
-    /* 🔽 reduce size here */
-    max-width: 100%;
-    margin: 0px auto 0;
-}
-
-.svgWrapper svg {
-    width: 100%;
-    height: auto;
-    display: block;
-}
-
 
 .exploreWrapper {
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
     background: white;
-    padding: 1.5rem 3rem;
-    display: inline-block;
-    /* Use clip-path or absolute + width to mimicking the "sticking out" look */
-    width: 450px;
-    /* clip-path: polygon(0 0, 100% 0, 95% 100%, 0% 100%); */
-    text-align: right;
+    padding: 1rem 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: auto;
+    min-width: 220px;
+    z-index: 100;
+    transition: all 0.3s ease;
+}
+
+.exploreWrapper:hover {
+    background: #f8f8f8;
 }
 
 .exploreButton {
     background: transparent;
     border: none;
-    font-size: 24px;
-    font-weight: 500;
+    font-size: 18px;
+    font-weight: 600;
     color: #191538;
-    text-align: right;
     cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 0.5px;
 }
 
 .bottomRight {
     position: absolute;
-    bottom: 20px;
-    right: 60px;
+    bottom: 40px;
+    right: 80px;
     text-align: left;
-    max-width: 400px;
-    padding-right: 20px;
+    max-width: 450px;
 }
 
 .bottomRight p {
-    color: #7C8DBC;
-    font-size: 20px;
+    color: #A0ACCB;
+    font-size: 15px;
     line-height: 1.6;
 }
 
 .bottomRight strong {
     color: white;
+    font-weight: 600;
 }
 
 @media (max-width: 1024px) {
@@ -183,6 +178,15 @@
     }
     .bottomRight{
         max-width: 45%;
+    }
+
+    .exploreWrapper {
+        padding: 0.8rem 1.75rem;
+        min-width: 200px;
+    }
+
+    .exploreButton {
+        font-size: 18px;
     }
 }
 
@@ -223,14 +227,15 @@
     }
 
     .exploreWrapper {
-        width: 100%;
-        max-width: 250px;
-        padding: 1rem 2rem;
+        width: auto;
+        min-width: 180px;
+        max-width: 220px;
+        padding: 0.75rem 1.75rem;
         text-align: center;
     }
 
     .exploreButton {
-        font-size: 18px;
+        font-size: 16px;
     }
 
     .bottomRight {
@@ -270,14 +275,15 @@
     }
 
     .exploreWrapper {
-        width: 100%;
-        max-width: 250px;
-        padding: 1rem 2rem;
+        width: auto;
+        min-width: 160px;
+        max-width: 200px;
+        padding: 0.6rem 1.5rem;
         text-align: center;
     }
 
     .exploreButton {
-        font-size: 18px;
+        font-size: 15px;
     }
 
     .bottomRight {

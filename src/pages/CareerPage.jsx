@@ -7,74 +7,94 @@ import Swal from "sweetalert2";
 
 const openRoles = [
   {
+    title: "Research Assistant – Pharmaceutical Formulations",
+    role_focus: "Assisting in formulation development, sample testing, documentation.",
+    type: "Full-time",
+    location: "Chennai"
+  },
+  {
     title: "Pharmacist",
-    role_focus:
-      "We are looking for a qualified Pharmacist to dispense medicines, manage inventory, and guide patients.",
+    role_focus: "Dispensing medicines, managing inventory, and guiding patients.",
+    type: "Full-time",
+    location: "Chennai"
   },
   {
     title: "Staff Nurse",
-    role_focus:
-      "We are looking for a caring Staff Nurse to provide patient care, assist doctors, and monitor recovery.",
+    role_focus: "Providing patient care, assisting doctors, and monitoring recovery.",
+    type: "Full-time",
+    location: "Chennai"
   },
   {
     title: "Physician Assistant",
-    role_focus:
-      "We are looking for a Physician Assistant to support doctors in diagnosis, procedures, and patient care.",
+    role_focus: "Supporting doctors in diagnosis, procedures, and patient care.",
+    type: "Full-time",
+    location: "Chennai"
   },
   {
     title: "Surgical Nurse",
-    role_focus:
-      "We are looking for a Surgical Nurse to assist in surgeries and ensure patient safety during procedures.",
+    role_focus: "Assisting in surgeries and ensuring patient safety during procedures.",
+    type: "Full-time",
+    location: "Chennai"
   },
   {
     title: "Lab Technician",
-    role_focus:
-      "We are looking for a Lab Technician to conduct tests, handle lab equipment, and maintain reports.",
+    role_focus: "Conducting tests, handling lab equipment, and maintaining reports.",
+    type: "Full-time",
+    location: "Chennai"
   },
   {
     title: "Office Staff",
-    role_focus:
-      "We are looking for Office Staff to handle administrative tasks and support daily operations.",
+    role_focus: "Handling administrative tasks and supporting daily operations.",
+    type: "Full-time",
+    location: "Chennai"
   },
   {
     title: "Front Office Receptionist",
-    role_focus:
-      "We are looking for a Receptionist to manage front desk operations, calls, and appointments.",
+    role_focus: "Managing front desk operations, calls, and appointments.",
+    type: "Full-time",
+    location: "Chennai"
   },
   {
     title: "Accountant",
-    role_focus:
-      "We are looking for an Accountant to manage billing, financial records, and daily transactions.",
+    role_focus: "Managing billing, financial records, and daily transactions.",
+    type: "Full-time",
+    location: "Chennai"
   },
   {
     title: "Store Assistant",
-    role_focus:
-      "We are looking for a Store Assistant to manage stock, organize supplies, and maintain inventory.",
+    role_focus: "Managing stock, organizing supplies, and maintaining inventory.",
+    type: "Full-time",
+    location: "Chennai"
   },
   {
     title: "Managers",
-    role_focus:
-      "We are looking for Managers to oversee operations, manage teams, and ensure smooth workflow.",
+    role_focus: "Overseeing operations, managing teams, and ensuring smooth workflow.",
+    type: "Full-time",
+    location: "Chennai"
   },
   {
     title: "Field Officers",
-    role_focus:
-      "We are looking for Field Officers to handle on-ground coordination and external operations.",
+    role_focus: "Handling on-ground coordination and external operations.",
+    type: "Full-time",
+    location: "Chennai"
   },
   {
     title: "Duty Doctors & Consultants",
-    role_focus:
-      "We are looking for Duty Doctors & Consultants to provide consultation, diagnosis, and treatment.",
+    role_focus: "Providing consultation, diagnosis, and treatment.",
+    type: "Full-time",
+    location: "Chennai"
   },
   {
     title: "Pharmacy Manager",
-    role_focus:
-      "We are looking for a Pharmacy Manager to supervise operations and manage pharmacy staff.",
+    role_focus: "Supervising operations and managing pharmacy staff.",
+    type: "Full-time",
+    location: "Chennai"
   },
   {
     title: "Delivery Assistant",
-    role_focus:
-      "We are looking for a Delivery Assistant to handle deliveries and support logistics operations.",
+    role_focus: "Handling deliveries and supporting logistics operations.",
+    type: "Full-time",
+    location: "Chennai"
   },
 ];
 
@@ -158,8 +178,10 @@ const CareerPage = () => {
       newErrors.message = "Message must be at least 10 characters";
     }
 
-    // File validation (if file is selected)
-    if (selectedFile) {
+    // File validation
+    if (!selectedFile) {
+      newErrors.upload = "Resume upload is required";
+    } else {
       const allowedTypes = [
         "application/pdf",
         "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
@@ -440,7 +462,8 @@ const CareerPage = () => {
                     >
                       <div>
                         <p className="role-name">{role.title}</p>
-                        <p className="role-meta">{role.role_focus}</p>
+                        <p className="role-focus">Role Focus: {role.role_focus}</p>
+                        <p className="role-meta">{role.type} | {role.location}</p>
                       </div>
 
                       <button
@@ -488,6 +511,10 @@ const CareerPage = () => {
                 </button>
               </div>
             </div>
+          </div>
+
+          <div className="hero-portrait framed" ref={portraitRef}>
+            <img src={personOne} alt="Career Opportunities" />
           </div>
         </div>
       </section>
@@ -622,6 +649,10 @@ const CareerPage = () => {
                       {errors.upload}
                     </span>
                   )}
+                  <p className="upload-hint">
+                    Drag & drop your file here (PDF, DOCX, JPG, PNG) <br />
+                    Max size: 5MB
+                  </p>
                 </div>
 
                 <button
@@ -632,10 +663,6 @@ const CareerPage = () => {
                   {isSubmitting ? "Submitting..." : "Submit"}
                 </button>
               </div>
-              <p className="upload-hint">
-                Drag & drop your file here (PDF, DOCX, JPG, PNG) <br />
-                Max size: 5MB
-              </p>
             </form>
           </div>
         </div>

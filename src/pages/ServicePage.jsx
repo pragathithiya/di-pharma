@@ -191,6 +191,15 @@ const ServicePage = () => {
     return () => observer.disconnect();
   }, []);
 
+  const scrollToSection = (id) => {
+    const element = document.getElementById(id);
+    if (element) {
+      const yOffset = -100;
+      const y = element.getBoundingClientRect().top + window.pageYOffset + yOffset;
+      window.scrollTo({ top: y, behavior: "smooth" });
+    }
+  };
+
   return (
     <div className="service-page">
       {/* Hero Section */}
@@ -205,8 +214,8 @@ const ServicePage = () => {
         <div className="service-hero-content">
           <p className="service-hero-kicker">Our Services</p>
           <h1 className="service-hero-title">
-            DI Polyclinic offers <br className="mobile"/> comprehensive{" "}
-            <br className="desktop"/>
+            DI Polyclinic offers <br className="mobile" /> comprehensive{" "}
+            <br className="desktop" />
             medical services
           </h1>
           <p className="service-hero-subtitle">
@@ -217,7 +226,7 @@ const ServicePage = () => {
 
       {/* Services Cards */}
       <section className="service-cards-section" ref={cardsRef}>
-        <div className="service-card card-1">
+        <div className="service-card card-1" id="doctor-will">
           <div className="service-card-inner">
             <div className="service-card-icon-wrapper">
               <img
@@ -232,7 +241,7 @@ const ServicePage = () => {
             </p>
           </div>
         </div>
-        <div className="service-card card-2">
+        <div className="service-card card-2" id="wholesale">
           <div className="service-card-inner">
             <div className="service-card-icon-wrapper">
               <img
@@ -247,7 +256,7 @@ const ServicePage = () => {
             </p>
           </div>
         </div>
-        <div className="service-card card-3">
+        <div className="service-card card-3" id="laboratory">
           <div className="service-card-inner">
             <div className="service-card-icon-wrapper">
               <img src={lab} alt="Service Icon" className="service-card-icon" />
@@ -258,7 +267,7 @@ const ServicePage = () => {
             </p>
           </div>
         </div>
-        <div className="service-card card-4">
+        <div className="service-card card-4" id="research">
           <div className="service-card-inner">
             <div className="service-card-icon-wrapper">
               <img
@@ -273,7 +282,7 @@ const ServicePage = () => {
             </p>
           </div>
         </div>
-        <div className="service-card card-5">
+        <div className="service-card card-5" id="indocontinental">
           <div className="service-card-inner">
             <div className="service-card-icon-wrapper">
               <img
@@ -377,7 +386,7 @@ const ServicePage = () => {
               </svg>
               Dr.Will
             </span>
-            <span className="service-brand-pill">
+            <span className="service-brand-pill" onClick={() => scrollToSection("research")}>
               {/* <img src={diresearch} alt="diResearch" /> */}
               <svg
                 width="35"
@@ -393,7 +402,7 @@ const ServicePage = () => {
               </svg>
               Di Research
             </span>
-            <span className="service-brand-pill">
+            <span className="service-brand-pill" onClick={() => scrollToSection("indocontinental")}>
               <img
                 src={indocontent}
                 alt="diIndo Continental"
@@ -415,14 +424,14 @@ const ServicePage = () => {
             </svg> 
             Indo Continental */}
             </span>
-            <span className="service-brand-pill">
+            <span className="service-brand-pill" onClick={() => scrollToSection("laboratory")}>
               <img src={mj7} alt="mj7" style={{ height: "60px" }} />
             </span>
-            <span className="service-brand-pill">
-              <img src={diwhole} alt="mj7" style={{ height: "60px" }} />
+            <span className="service-brand-pill" onClick={() => scrollToSection("wholesale")}>
+              <img src={diwhole} alt="diwhole" style={{ height: "60px" }} />
             </span>
-            <span className="service-brand-pill">
-              <img src={g7} alt="mj7" style={{ height: "75px" }} />
+            <span className="service-brand-pill" onClick={() => scrollToSection("wholesale")}>
+              <img src={g7} alt="g7" style={{ height: "75px" }} />
             </span>
           </section>
           <section className="service-brands-section">
@@ -446,7 +455,7 @@ const ServicePage = () => {
               </svg>
               Dr.Will
             </span>
-            <span className="service-brand-pill">
+            <span className="service-brand-pill" onClick={() => scrollToSection("research")}>
               {/* <img src={diresearch} alt="diResearch" /> */}
               <svg
                 width="35"
@@ -462,7 +471,7 @@ const ServicePage = () => {
               </svg>
               Di Research
             </span>
-            <span className="service-brand-pill">
+            <span className="service-brand-pill" onClick={() => scrollToSection("indocontinental")}>
               <img
                 src={indocontent}
                 alt="diIndo Continental"
@@ -507,8 +516,8 @@ const ServicePage = () => {
         {/* Left Quote */}
         <svg
           className="quote-mark quote-mark-left"
-          width="253"
-          height="187"
+          width="180"
+          height="133"
           viewBox="0 0 253 187"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
@@ -519,8 +528,8 @@ const ServicePage = () => {
         {/* Right Quote */}
         <svg
           className="quote-mark quote-mark-right"
-          width="274"
-          height="202"
+          width="190"
+          height="140"
           viewBox="0 0 274 202"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
