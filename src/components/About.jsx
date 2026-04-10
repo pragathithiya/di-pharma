@@ -37,9 +37,9 @@ const About = () => {
               <path
                 d="M23 40H56M56 40L43.625 56M56 40L43.625 24"
                 stroke="white"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
               />
             </svg>
           </motion.div>

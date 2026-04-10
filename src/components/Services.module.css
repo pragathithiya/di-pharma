@@ -114,9 +114,9 @@
 
 
 .cardText {
-  font-size: 24px;
-  line-height: 1.45;
-  font-weight: 500;
+  font-size: 19px;
+  line-height: 1.4;
+  font-weight: 400;
   color: #11162A;
   letter-spacing: -0.01em;
 }
@@ -157,6 +157,17 @@
     font-size: 18px;
   }
 
+  .card {
+    min-height: 400px;
+    padding: 3rem 2rem;
+  }
+
+  .cardContent {
+    top: 80px;
+    left: 90px;
+    max-width: 300px;
+  }
+
   .cardText {
     font-size: 20px;
   }
@@ -188,17 +199,28 @@
     max-width: 100%;
   }
 
+  .number {
+    font-size: 10rem;
+    top: -30px;
+    left: -10px;
+  }
+
+  .number {
+    font-size: 11rem;
+    top: -35px;
+    left: -10px;
+    opacity: 0.8;
+  }
+
+  .cardContent {
+    left: 90px;
+    top: 80px;
+    max-width: 220px;
+  }
+
   .grid {
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    height: auto;
-  }
-
-  .card {
-    min-height: 350px;
-  }
-
-  .card:nth-child(2) {
-    top: 0;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
   }
 
   .backgroundSvg {
@@ -275,7 +297,7 @@
   }
 
   .buttonContainer {
-    top: -40px;
+    top: -70px;
   }
 
   .viewButton {
@@ -308,19 +330,19 @@
   }
 
   .cardContent {
-    left: 90px;
-    max-width: 190px;
-    top: 70px;
+    left: 80px;
+    max-width: 240px;
+    top: 80px;
   }
 
   .card:nth-child(1) .cardContent {
-    left: 70px;
-    max-width: 190px;
-    top: 70px;
+    left: 80px;
+    max-width: 240px;
+    top: 80px;
   }
 
   .cardText {
-    font-size: 15px;
+    font-size: 16px;
   }
 
   /* .buttonContainer {
@@ -330,17 +352,18 @@
   .viewButton {
     font-size: 15px;
   }
-  
+
 }
 
 @media (max-width: 420px) {
-  .description{
+  .description {
     font-size: 14px;
   }
+
   .cardText {
-    font-size: 14px;
+    font-size: 16px;
   }
-  
+
 }
 
 /* Extra small mobile */
@@ -368,24 +391,24 @@
   }
 
   .cardContent {
-    left: 90px;
-    max-width: 190px;
-    top: 70px;
+    left: 80px;
+    max-width: 220px;
+    top: 80px;
   }
 
   .card:nth-child(1) .cardContent {
-    left: 70px;
-    max-width: 190px;
-    top: 70px;
+    left: 80px;
+    max-width: 220px;
+    top: 80px;
   }
 
   .cardText {
-    font-size: 14px;
+    font-size: 16px;
   }
 
-  /* .buttonContainer {
-    top: 5px;
-  } */
+  .buttonContainer {
+    top: -50px;
+  }
 
   .viewButton {
     font-size: 15px;
@@ -393,9 +416,10 @@
 }
 
 @media (max-width: 330px) {
-  .services{
+  .services {
     padding: 1rem;
   }
+
   .heading {
     font-size: 22px;
   }
@@ -415,24 +439,24 @@
   }
 
   .cardContent {
-    left: 80px;
-    max-width: 175px;
-    top: 60px;
+    left: 70px;
+    max-width: 200px;
+    top: 80px;
   }
 
   .card:nth-child(1) .cardContent {
     left: 70px;
-    max-width: 175px;
-    top: 60px;
+    max-width: 200px;
+    top: 80px;
   }
 
   .cardText {
-    font-size: 14px;
+    font-size: 16px;
   }
 
-  /* .buttonContainer {
-    top: 1px;
-  } */
+  .buttonContainer {
+    top: -50px;
+  }
 
   .viewButton {
     font-size: 14px;

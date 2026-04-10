@@ -21,6 +21,7 @@
   font-weight: 800;
   letter-spacing: 1rem;
 
+  white-space: nowrap;
   user-select: none;
   pointer-events: none;
   z-index: 999;
@@ -313,8 +314,8 @@
 /* Tablet (768px - 1023px) */
 @media (min-width: 768px) and (max-width: 1023px) {
   .big-title {
-    font-size: 9.8rem;
-    letter-spacing: 0.6rem;
+    font-size: 6.5rem;
+    letter-spacing: 0.4rem;
   }
 
   .footer-content {
@@ -363,16 +364,16 @@
 @media (max-width: 990px) {
 
   .big-title {
-    font-size: 9.2rem;
-    letter-spacing: 0.5rem;
+    font-size: 6.2rem;
+    letter-spacing: 0.4rem;
   }
 }
 
 @media (max-width: 870px) {
 
   .big-title {
-    font-size: 8.5rem;
-    letter-spacing: 0.4rem;
+    font-size: 5.5rem;
+    letter-spacing: 0.35rem;
   }
 }
 

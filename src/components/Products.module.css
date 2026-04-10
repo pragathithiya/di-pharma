@@ -65,7 +65,7 @@
     height: 100%;
 }
 
-.card p {
+.descriptionContent {
     max-width: 285px;
     display: flex;
     flex-direction: column;
